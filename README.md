@@ -4,8 +4,13 @@ Sistema automatizado de portão de garagem utilizando CLP e linguagem Ladder, co
 
 Integrantes:
 Gabriel Goes - 824123004
+
 Heloísa Paulino Ribeiro - 824111620
+
 Kaio Ghesa -  824114192
+
 Pedro Hipolito dos Santos - 825221416
+
 Vitória dos Santos Marques Ferreira - 823135036
+
 
